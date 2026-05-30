@@ -1,0 +1,140 @@
+/*Accueil*/
+body {
+	background: #f5f5f5;
+	margin: auto;
+	border-left: 8px solid skyblue;
+	border-right: 8px solid skyblue;
+}
+#banniere {
+	width: 100%;
+	height: 300px;
+	border-top: 5px solid #8ed8f8;
+	border-bottom: 5px solid #8ed8f8;
+}
+nav {
+	border-top: 4px solid #8ed8f8;
+	border-bottom: 4px solid #8ed8f8;
+	background: white;
+}
+nav ul {
+	display:flex;
+	list-style: none;
+}
+nav ul li {
+	margin:0 20px;
+}
+nav ul li a {
+	text-decoration: none;
+	color: red;
+	font-weight: bold;
+}
+#banniere img{
+	width: 100%;
+	height: 300px;
+}
+header p{
+	color: red;
+}
+section{
+	display: flex;
+	margin: 20px;
+
+}
+article{
+	text-align: justify;
+}
+article img{
+	
+	float: left;
+	margin-right: 20px;
+	margin-bottom: 10px;
+	
+}
+aside{
+	
+	background-image: url(fond_jaune2.png);
+	padding: 20px;
+	border-radius: 10px;
+	box-shadow: 0px 2px 6px;
+	box-sizing: border-box;
+	margin-left: 20px;
+	height: 300px;
+
+	
+	
+
+	
+}
+#B{
+	display: inline-block;
+	margin-left: 20px;
+}
+section article,aside #a2{
+	display: inline-block;
+	vertical-align: top;
+}
+footer{
+	border-top: 4px solid skyblue;
+	padding: 10px;
+	display: flex;
+
+}
+footer div{
+	width: 23%;
+}
+footer #a{
+	color: blue;
+}
+footer #b p, #c p, #d p{
+	color: blueviolet;
+}
+/*presentation*/
+#presentation article{
+	width: 90%;
+}
+section  #a2 {
+    height: 400px;
+	width:500px ;
+	float: right;
+}
+#a p{
+	line-height: 2;
+}
+/*formation*/
+#t{
+	width: 50%;
+	margin: auto;
+	border-collapse: collapse;
+	margin-top: 30px;
+}
+#t thead{
+	border: 1px solid black;
+	padding: 20px;
+	text-align: center;
+	background: skyblue;
+	height: 40px;
+}
+#t tr{
+	border: 1px solid black;
+	padding: 20px;
+	text-align: center;
+
+}
+#t tr#l1,#t tr#l2, #t tr#l3{
+	background: lightpink;
+}
+/*contact*/
+#contact article #k,  #y{
+	display: inline-block;
+	vertical-align: text-top;
+	
+}
+#contact article #k{
+	margin-left: 400px;
+}
+#k input[type="text"],
+#k textarea{
+	width: 400px;
+	padding: 5px;
+	box-sizing: border-box;
+}
